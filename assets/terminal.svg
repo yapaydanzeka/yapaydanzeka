@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="420" viewBox="0 0 1280 420">
+  <style>
+    .m { font: 600 21px ui-monospace, 'SFMono-Regular', Consolas, monospace; fill: #f4ede1; white-space: pre; }
+    .p { fill: #ff6b1a; }
+    .s { fill: #a89d8e; }
+    .ok { fill: #7fd88f; }
+    .sat { opacity: 0; animation: gel 14s steps(1) infinite; }
+    .s1 { animation-delay: .2s; } .s2 { animation-delay: 1s; } .s3 { animation-delay: 1.6s; } .s4 { animation-delay: 2.2s; }
+    .s5 { animation-delay: 3.2s; } .s6 { animation-delay: 4s; } .s7 { animation-delay: 4.6s; } .s8 { animation-delay: 5.6s; }
+    .s9 { animation-delay: 6.4s; } .s10 { animation-delay: 7.2s; }
+    @keyframes gel { 0% { opacity: 1; } 95% { opacity: 1; } 100% { opacity: 0; } }
+    .imlec { animation: im 1s steps(1) infinite; }
+    @keyframes im { 50% { opacity: 0; } }
+  </style>
+  <rect width="1280" height="420" rx="24" fill="#14110e"/>
+  <rect width="1280" height="50" rx="24" fill="#1c1814"/>
+  <rect y="26" width="1280" height="24" fill="#1c1814"/>
+  <circle cx="34" cy="25" r="7" fill="#ff6b1a"/><circle cx="58" cy="25" r="7" fill="#3a2a22"/><circle cx="82" cy="25" r="7" fill="#3a2a22"/>
+  <text x="640" y="31" text-anchor="middle" class="m s" style="font-size:15px">fox@atolye — yapaydanzeka</text>
+
+  <text x="40" y="98" class="m sat s1"><tspan class="p">fox@atolye</tspan>:~$ whoami</text>
+  <text x="40" y="132" class="m sat s2"><tspan class="s">→</tspan> Türkçe yapay zeka kanalı. Maskot + sunucu: Fox 🦊</text>
+  <text x="40" y="166" class="m sat s3"><tspan class="s">→</tspan> Yapay zekayı deniyorum, ücretsiz yolunu buluyorum.</text>
+  <text x="40" y="200" class="m sat s4"><tspan class="s">→</tspan> Videoda ne kullandıysam burada açık kaynak.</text>
+
+  <text x="40" y="252" class="m sat s5"><tspan class="p">fox@atolye</tspan>:~$ cat kurallar.txt</text>
+  <text x="40" y="286" class="m sat s6"><tspan class="ok">[1]</tspan> Önce ücretsiz yol. Ücretliyse açıkça söylerim.</text>
+  <text x="40" y="320" class="m sat s7"><tspan class="ok">[2]</tspan> Denemediğim aracı anlatmam.</text>
+  <text x="40" y="354" class="m sat s8"><tspan class="ok">[3]</tspan> Her skill: kur, çalıştır, 1 dakikada sonuç.</text>
+
+  <text x="40" y="398" class="m sat s9"><tspan class="p">fox@atolye</tspan>:~$ <tspan class="imlec p">█</tspan></text>
+</svg>
